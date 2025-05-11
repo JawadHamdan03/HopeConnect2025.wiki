@@ -1,1 +1,3 @@
-Welcome to the HopeConnect2025 wiki!
+Course: Advanced Software Engineering – Spring 2025
+Instructor: Dr. Amjad AbuHassan
+Project: HopeConnect – Supporting Orphaned Children in Gaza After War
