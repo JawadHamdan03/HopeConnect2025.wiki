@@ -22,3 +22,13 @@ src/
 ├── middlewares/      
 ├── routes/           
 └── server.js  
+
+Benefits of This Architecture
+
+Separation of Concerns: Easier to maintain and debug
+
+Scalability: Easily add features or services
+
+Security: Role-based control and centralized auth
+
+Testability: Layers are independently testable
