@@ -1,13 +1,1 @@
-Welcome to the HopeConnect2025 wiki!
-
-HopeConnect is a RESTful backend API designed to facilitate transparent donations, sponsorships, and support for orphaned children in Gaza. The platform bridges donors, volunteers, and orphanages while ensuring accountability and impact tracking.
-
-Tech Stack:
-
-backend Framework: Node.js 
-
-database: MySQL 
-
-API Type: RESTful API
-
-Documentation Tools: Postman 
+HopeConnect is a humanitarian platform designed to support orphaned children in Gaza affected by war. The system allows for managing orphan profiles, enabling sponsorships, organizing donations and logistics, coordinating volunteers, and maintaining transparency with revenue and emergency support features.
