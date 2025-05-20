@@ -10,4 +10,4 @@ database: MySQL
 
 API Type: RESTful API
 
-Documentation Tools: Postman ,Swagger 
+Documentation Tools: Postman 
