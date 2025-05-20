@@ -14,3 +14,11 @@ This makes the system scalable, secure, and easy to maintain.
 API Endpoints: Grouped into Orphans, Users, Sponsorships, Orphanages, Campaigns, Tasks.
 
 Database Design: Relational with entities such as User, Orphan, Sponsorship, Campaign, VolunteerTask
+
+# Folder Structure:
+src/
+├── config/          
+├── controllers/      
+├── middlewares/      
+├── routes/           
+└── server.js  
