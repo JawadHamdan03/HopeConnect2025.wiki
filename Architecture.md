@@ -1,4 +1,15 @@
-MVC Pattern: Clear separation of models, views (logic), and controllers (routes).
+layered architecture ( routes – controllers – middlewares – database layer)
+
+The code is cleanly organized in layers:
+
+Routes handle HTTP paths
+
+Controllers manage logic
+
+Middleware secures the APIs
+
+Database access is centralized in the config layer
+This makes the system scalable, secure, and easy to maintain.
 
 API Endpoints: Grouped into Orphans, Users, Sponsorships, Orphanages, Campaigns, Tasks.
 
