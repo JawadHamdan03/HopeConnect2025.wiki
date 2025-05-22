@@ -23,3 +23,5 @@ emergency_campaigns and emergency_donations manage time-sensitive fundraising ef
 partners represent external organizations collaborating with the platform.
 
 revenue_transactions help in tracking the financial sustainability of the platform.
+
+![image](https://github.com/user-attachments/assets/a8770c2b-2867-4023-a2f8-3d391a527256)
