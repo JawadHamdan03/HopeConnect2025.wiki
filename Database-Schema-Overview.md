@@ -1,4 +1,4 @@
-![Database digram](https://drive.google.com/file/d/16nNc67WewpPBrtquT5UmUJyE7f7B_1Ys/view?usp=sharing)
+[Database Schema](https://drive.google.com/file/d/16nNc67WewpPBrtquT5UmUJyE7f7B_1Ys/view?usp=sharing)
 
 
 Relationships and Constraints
